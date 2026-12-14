@@ -83,13 +83,13 @@ class TestParamSerialization:
         route = respx.get(f"{BASE_URL}/site-platform").mock(
             return_value=httpx.Response(
                 200,
-                json={"domain": "example.com", "data": {"domain": "example.com", "platform": {"name": "WordPress", "category": "cms", "confidence": "definite", "evidence": "/wp-content/"}, "other_platforms": [], "add_ons": [], "response_time_ms": 310}, "credits_used": 1, "credits_remaining": 99},
+                json={"domain": "example.com", "data": {"domain": "example.com", "platform": {"name": "WordPress", "category": "cms", "confidence": "definite", "evidence": "/wp-content/"}, "other_platforms": [], "add_ons": [], "response_time_ms": 310}, "credits_used": 10, "credits_remaining": 99},
             )
         )
         res = await async_client.site_platform("example.com")
         assert "domain=example.com" in str(route.calls[0].request.url)
         assert res["data"]["platform"]["name"] == "WordPress"
-        assert res["credits_used"] == 1
+        assert res["credits_used"] == 10
 
     @pytest.mark.asyncio
     @respx.mock
