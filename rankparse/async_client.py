@@ -96,7 +96,7 @@ class AsyncRankParseClient(BaseClient):
         return await self._get("/tech-stack", domain=domain)
 
     async def site_platform(self, domain: str) -> dict:
-        """What the site runs on (WordPress, Wix, Shopify, ...), from one live fetch. 1 credit."""
+        """What the site runs on (WordPress, Wix, Shopify, ...), from one live fetch. 10 credits."""
         return await self._get("/site-platform", domain=domain)
 
     async def site_health(self, domain: str) -> dict:

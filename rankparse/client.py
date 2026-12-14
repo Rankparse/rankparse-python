@@ -96,7 +96,7 @@ class RankParseClient(BaseClient):
         return self._get("/tech-stack", domain=domain)
 
     def site_platform(self, domain: str) -> dict:
-        """What the site runs on (WordPress, Wix, Shopify, ...), from one live fetch. 1 credit."""
+        """What the site runs on (WordPress, Wix, Shopify, ...), from one live fetch. 10 credits."""
         return self._get("/site-platform", domain=domain)
 
     def site_health(self, domain: str) -> dict:
