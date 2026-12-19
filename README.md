@@ -2,7 +2,7 @@
 
 Official Python SDK for the [RankParse](https://rankparse.com) SEO API.
 
-RankParse gives you cheap, programmatic access to 25+ SEO signals — backlinks, domain authority, tech stack, page metadata, and more — powered by pre-processed Common Crawl data.
+RankParse gives you fast programmatic access to 60+ SEO endpoints — link graph backlinks, domain authority, tech stack, live page checks, Search Console, rank tracking, Data Wallet, and more.
 
 ## Install
 
